@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: scores-api
+Version: 0.1.0
+Summary: Simple FastAPI service to store Space Invaders scores
+Author: Adri
+Requires-Python: >=3.11
+Requires-Dist: fastapi[standard]>=0.112.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: sqlalchemy>=2.0.30
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: alembic>=1.13.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: aiosqlite>=0.21.0
+Requires-Dist: greenlet>=3.2.4
+Requires-Dist: pathlib>=1.0.1
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: factory-boy; extra == "dev"
+Requires-Dist: faker; extra == "dev"

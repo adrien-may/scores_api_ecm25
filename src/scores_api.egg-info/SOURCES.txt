@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/db.py
+src/main.py
+src/models.py
+src/scores_api.egg-info/PKG-INFO
+src/scores_api.egg-info/SOURCES.txt
+src/scores_api.egg-info/dependency_links.txt
+src/scores_api.egg-info/requires.txt
+src/scores_api.egg-info/top_level.txt
+tests/test_main.py
